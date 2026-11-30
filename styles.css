@@ -169,9 +169,10 @@ nav ul a.active,nav ul a:hover{
     min-width: 280px;
     display: flex;
     flex-direction: column;
+    margin-bottom: 20px;
  }
  .project-card h3 {
-    margin-top: 0;
+    margin-top: 10px;
     color: #2d2d2d;
 }
 
@@ -179,6 +180,7 @@ nav ul a.active,nav ul a:hover{
     margin-top: auto;
     padding-top: 10px;
     justify-content: flex-start;
+    margin-top: 15px;
 }
 
 
